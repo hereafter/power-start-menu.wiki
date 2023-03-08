@@ -4,4 +4,4 @@ Tweak Start menu for Windows 11
 
 **2. No Searchbox**
 
-**3. Transparent Background **
+**3. Transparent Background**
