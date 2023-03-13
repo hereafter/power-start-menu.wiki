@@ -1,4 +1,7 @@
-Tweak Start menu for Windows 11
+
+Version 1.0 is ready.
+Currently support OS Build 22621, tested with 22621.1344 and 22621.607
+
 
 **1. No Recommentations**
 
