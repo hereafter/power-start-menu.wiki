@@ -4,6 +4,14 @@ Power Start Menu 1.0 is ready.
 Currently support Windows 11 **x64 Build 22621**, tested with **22621.1344** and **22621.607**.
 Arm64 builds and Build 22000 support is going through more testings.
 
+Tweak the start menu of windows 11 to unleash the full POWER.
+
+This app currently enables you to customize the looks of the Start menu in Windows 11, including background transparency, hide search box, hide suggestions.
+
+More tweaks will be added. Please visit github discussions if you have more ideas.
+
+![](https://user-images.githubusercontent.com/1483954/225414595-a7f3bd2d-a50c-4060-962a-e8332066fab6.png)
+
 ## Features
 
 **1. No Recommentations**
