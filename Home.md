@@ -1,5 +1,7 @@
 
-Power Start Menu 1.0 is ready.
+Power Start Menu 1.1 is ready.
+
+
 
 Currently support Windows 11 **x64 Build 22621**, tested with **22621.1344** and **22621.607**.
 Arm64 builds and Build 22000 support is going through more testings.
