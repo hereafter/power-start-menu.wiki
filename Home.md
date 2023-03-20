@@ -3,7 +3,12 @@ Power Start Menu 1.1 is ready.
 
 [Release Notes](https://github.com/hereafter/power-start-menu/wiki/Release-Notes)
 
-Currently support Windows 11 **x64 Build 22621**, tested with **22621.1344** and **22621.607**.
+***
+
+Currently support Windows 11 **x64 Build 22621** **Build 22000**, tested with **22621.1344** and **22621.607**.
+
+
+22000.194
 Arm64 builds needs more testings.
 
 Tweak the start menu of windows 11 to unleash the full POWER.
