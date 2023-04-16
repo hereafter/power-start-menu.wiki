@@ -25,5 +25,17 @@ Scroll among pages of Pinned apps
 ![image](https://user-images.githubusercontent.com/1483954/232309914-80be5f1c-35f9-4c93-ab23-f62291d27441.png)
 
 
+# Pinned apps quick launch
+
+Hold down WIN key, use the following mapping for the pinned app.
+Row #1: 123456 
+Row #2: QWERTY
+Row #3: ASDFGH
+Row #4: ZXCVBN
+
+illustrated by the following picture:
+
+![image](https://user-images.githubusercontent.com/1483954/232311044-3ef94b59-e7ea-4528-86aa-76ff904bda76.png)
+
 
 
