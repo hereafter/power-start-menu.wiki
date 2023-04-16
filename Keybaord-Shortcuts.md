@@ -37,5 +37,10 @@ illustrated by the following picture:
 
 ![image](https://user-images.githubusercontent.com/1483954/232311044-3ef94b59-e7ea-4528-86aa-76ff904bda76.png)
 
+# Locations quick launch
+
+The locations next to the POWER button are mapped with Keyboard shortcuts **CTRL+1...9**
+
+![image](https://user-images.githubusercontent.com/1483954/232311825-49c2ee24-5167-45af-a9f5-7ca7852a193e.png)
 
 
