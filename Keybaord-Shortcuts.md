@@ -15,4 +15,5 @@ goto "**Recommended**"
 
 ## WIN+LEFT
 Go back to the main panel
+
 ![image](https://user-images.githubusercontent.com/1483954/232309167-3be20e16-da22-43a1-9b47-a1af08238153.png)
