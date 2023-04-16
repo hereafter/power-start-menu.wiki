@@ -24,6 +24,8 @@ Scroll among pages of Pinned apps
 
 ![image](https://user-images.githubusercontent.com/1483954/232309914-80be5f1c-35f9-4c93-ab23-f62291d27441.png)
 
+These shortcuts work inside Folder List too.
+
 
 # Pinned apps quick launch
 
@@ -36,6 +38,11 @@ Row #4: ZXCVBN
 illustrated by the following picture:
 
 ![image](https://user-images.githubusercontent.com/1483954/232311044-3ef94b59-e7ea-4528-86aa-76ff904bda76.png)
+
+These shortcuts work inside a Folder list too.
+
+![image](https://user-images.githubusercontent.com/1483954/232312141-e4c57b6e-e1f6-47bc-9c3d-2a7d48b2ae32.png)
+
 
 # Locations quick launch
 
