@@ -22,7 +22,7 @@ Go back to the main panel
 ## WIN+PGDN/PGUP
 Scroll among pages of Pinned apps
 
-![image](https://user-images.githubusercontent.com/1483954/232309865-8b6fabb9-111e-4f20-bb11-372e1e4d7ee3.png)
+![image](https://user-images.githubusercontent.com/1483954/232309914-80be5f1c-35f9-4c93-ab23-f62291d27441.png)
 
 
 
