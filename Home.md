@@ -3,7 +3,8 @@ Power Start Menu 1.5 is ready.
 
 [Release Notes](https://github.com/hereafter/power-start-menu/wiki/Release-Notes)
 
-Now support various keyboard shortcuts to improve your productivity with the Start menu.
+Now support various [Keyboard shortcuts](https://github.com/hereafter/power-start-menu/wiki/Keybaord-Shortcuts) to improve your productivity with the Start menu.
+
 
 ***
 
