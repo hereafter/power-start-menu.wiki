@@ -6,10 +6,11 @@ This app gives that power back to you.
 
 You have four choices: 
 
-**Default**: Does what the OS provides
-**Shut down**: Shutdown the PC
-**Restart**: Restart the PC
-**Sleep**: Put the PC into Sleep
+* **Default**: Does what the OS provides
+* **Shut down**: Shutdown the PC
+* **Restart**: Restart the PC
+* **Sleep**: Put the PC into Sleep
+
 
 
 
