@@ -5,16 +5,7 @@ Power Start Menu 1.5 is ready.
 
 Now support various keyboard shortcuts to improve your productivity with the Start menu.
 
-
 ***
-
-Currently support Windows 11 **x64 Build 22621** **Build 22000**, Tested on the following builds
-
-* 22621.1344
-* 22621.607
-* 22000.194
-
-Arm64 builds needs more testings.
 
 Tweak the start menu of windows 11 to unleash the full POWER.
 
@@ -31,3 +22,9 @@ More tweaks will be added. Please visit github discussions if you have more idea
 **2. No Searchbox**
 
 **3. Transparent Background**
+
+**4. Customize when to show "All apps"**
+
+**5. Navigation with keyboard among panels**
+
+**6. Quickly launch pinned apps with keyboard shortcuts**
