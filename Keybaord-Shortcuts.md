@@ -1,4 +1,4 @@
-# Navigations
+# 1. Navigations
 There are two panels a start menu can navigate to, **All Apps**, and **Recommended**
 
 ## WIN+RIGHT
@@ -27,7 +27,7 @@ Scroll among pages of Pinned apps
 These shortcuts work inside Folder List too.
 
 
-# Pinned apps quick launch
+# 2. Pinned apps quick launch
 
 Hold down WIN key, use the following key mappings for the pinned apps.
 * Row #1: 123456 
@@ -44,7 +44,7 @@ These shortcuts work inside a Folder list too.
 ![image](https://user-images.githubusercontent.com/1483954/232312141-e4c57b6e-e1f6-47bc-9c3d-2a7d48b2ae32.png)
 
 
-# Locations quick launch
+# 3. Locations quick launch
 
 The locations next to the POWER button are mapped with Keyboard shortcuts **CTRL+1...9**
 
