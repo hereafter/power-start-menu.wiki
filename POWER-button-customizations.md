@@ -24,7 +24,7 @@ For example, the following icon suggests a **Restart**
 ![image](https://user-images.githubusercontent.com/1483954/232308495-8ab822b8-03e3-462d-948f-d6c1358a25d7.png)
 
 
-The** right click **is unaffected. It displays the complete menu.
+The **right click** is unaffected. It displays the complete menu.
 
 
 
