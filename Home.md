@@ -31,4 +31,4 @@ More tweaks will be added. Please visit github discussions if you have more idea
 
 **6. Quickly launch pinned apps with keyboard shortcuts**
 
-**7. Customize the POWER button **
+**7. Customize the POWER button**
