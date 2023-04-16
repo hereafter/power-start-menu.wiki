@@ -20,6 +20,7 @@ There are three triggers:
 Notice that the icon of the button now reflects what will happen if you left click.
 
 For example, the following icon suggests a **Restart**
+
 ![image](https://user-images.githubusercontent.com/1483954/232308495-8ab822b8-03e3-462d-948f-d6c1358a25d7.png)
 
 
