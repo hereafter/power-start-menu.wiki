@@ -17,3 +17,13 @@ goto "**Recommended**"
 Go back to the main panel
 
 ![image](https://user-images.githubusercontent.com/1483954/232309500-5fb641ac-a5ec-4483-8118-2ca36389b5bc.png)
+
+
+## WIN+PGDN/PGUP
+Scroll among pages of Pinned apps
+
+![image](https://user-images.githubusercontent.com/1483954/232309865-8b6fabb9-111e-4f20-bb11-372e1e4d7ee3.png)
+
+
+
+
