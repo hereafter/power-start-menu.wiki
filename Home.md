@@ -28,3 +28,5 @@ More tweaks will be added. Please visit github discussions if you have more idea
 **5. Navigation with keyboard among panels**
 
 **6. Quickly launch pinned apps with keyboard shortcuts**
+
+**7. Customize the POWER button **
