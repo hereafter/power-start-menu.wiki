@@ -1,3 +1,22 @@
+# Version 1.5
+
++ [NEW] Keyboard shortcuts, Including quick navigation among differnet panels, quick launch pinned items.
++ [FIX] Settings window is too small with high DPIs.
++ [FIX] Fine-tune pinned apps frame size under different settings.
+
+# Version 1.4
+
++ [NEW] Power Button Customizations: Single Click for Shutdown, Sleep or Restart.
+
+# Version 1.3
+
++ [NEW] Behavior: customize how all apps panel is displayed.
+
+# Version 1.2
+
++ [NEW] Arm64 supported
++ [NEW] MUI supports Chinese, Japanese, Korean, Spanish, German, French
+
 
 # Version 1.1
 
