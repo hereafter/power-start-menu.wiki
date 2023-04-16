@@ -29,7 +29,7 @@ These shortcuts work inside Folder List too.
 
 # Pinned apps quick launch
 
-Hold down WIN key, use the following mapping for the pinned app.
+Hold down WIN key, use the following key mappings for the pinned apps.
 Row #1: 123456 
 Row #2: QWERTY
 Row #3: ASDFGH
