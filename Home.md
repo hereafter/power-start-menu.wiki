@@ -1,7 +1,10 @@
 
-Power Start Menu 1.1 is ready.
+Power Start Menu 1.5 is ready.
 
 [Release Notes](https://github.com/hereafter/power-start-menu/wiki/Release-Notes)
+
+Now support various keyboard shortcuts to improve your productivity with the Start menu.
+
 
 ***
 
