@@ -1,3 +1,12 @@
+# Version 1.6
+
++[NEW] Behavior: Display start menu on the active monitor after pressing WIN key.
++[NEW] "Hibernate" action is added to the power button options.
++[FIX] Adapter with start layout system settings changes.
++[FIX] Better spacings of Pinned apps.
++[FIX] Power button icon is wrong sometimes.
+
+
 # Version 1.5
 
 + [NEW] Keyboard shortcuts, Including quick navigation among differnet panels, quick launch pinned items.
