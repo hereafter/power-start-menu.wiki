@@ -10,6 +10,7 @@ You have four actions to choose from:
 * **Shut down**: Shutdown the PC
 * **Restart**: Restart the PC
 * **Sleep**: Put the PC into Sleep
+* **Hibernate**: Put the PC into Hibernate
 
 There are three triggers:
 
